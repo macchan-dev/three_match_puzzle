@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
+import { BOARD_SIZE, PIECE_TYPES } from "./game-config";
 import {
-  BOARD_SIZE, PIECE_TYPES, makeCell, randomPiece, cellType, deepCopy,
+  makeCell, randomPiece, cellType, deepCopy,
   isAdjacent, createBoard, findMatchGroups, allMatchedCells, findMatches,
   hasPossibleMoves, applyGravity, triggerSpecials,
 } from "./game-logic";

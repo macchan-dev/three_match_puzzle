@@ -1,5 +1,4 @@
-export const BOARD_SIZE = 8;
-export const PIECE_TYPES = ["🍬", "🍭", "🍫", "🍩", "🍪", "🧁"];
+import { BOARD_SIZE, PIECE_TYPES } from "./game-config";
 
 export function makeCell(type, special = null) {
   return { type, special };
